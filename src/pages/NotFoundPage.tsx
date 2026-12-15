@@ -1,0 +1,2 @@
+import { Link } from 'react-router-dom'; import { SectionWrapper } from '../components/layout/SectionWrapper';
+export default function NotFoundPage(){ return <SectionWrapper><p className="text-xs uppercase tracking-widest text-orange-600">404</p><h1 className="mt-3 font-display text-5xl font-bold text-slate-950">Page not found</h1><Link className="mt-6 inline-block text-orange-700" to="/">Return home →</Link></SectionWrapper>; }

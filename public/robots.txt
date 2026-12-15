@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://oussama.pages.dev/sitemap.xml

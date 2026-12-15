@@ -1,0 +1,6 @@
+import { Download, ExternalLink } from 'lucide-react';
+import data from '../../data/cv.json';
+export function CVSection(){ return <div className="grid gap-6 lg:grid-cols-[.55fr_1fr]">
+  <div className="glass h-fit rounded-3xl p-7 md:p-8"><p className="text-xs font-bold uppercase tracking-[.2em] text-orange-600">Current resume</p><h2 className="mt-3 font-display text-3xl font-bold text-slate-950">{data.title}</h2><p className="mt-3 text-sm leading-7 text-slate-500">{data.note}</p><p className="mt-4 text-xs text-slate-500">{data.updated}</p><div className="mt-6 flex flex-wrap gap-3"><a href={data.pdf} download className="focus-ring inline-flex items-center gap-2 rounded-full bg-orange-600 px-5 py-3 text-sm font-bold text-white"><Download size={17}/>Download PDF</a><a href={data.pdf} target="_blank" rel="noreferrer" className="focus-ring inline-flex items-center gap-2 rounded-full border border-slate-200 px-5 py-3 text-sm font-semibold text-slate-950"><ExternalLink size={16}/>Open</a></div></div>
+  <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white"><iframe src={`${data.pdf}#view=FitH`} title="Oussama Serhane CV preview" className="h-[760px] w-full"/></div>
+</div>; }

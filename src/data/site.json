@@ -1,0 +1,136 @@
+{
+  "name": "Oussama Serhane, Ph.D.",
+  "shortName": "Oussama Serhane",
+  "tagline": "Computer Science Academic · Researcher · Innovation & Entrepreneurship",
+  "intro": "My work spans artificial intelligence, edge computing, next-generation networks, robotics, UAV systems, digital twins, IoT/ICN, and optimization.",
+  "welcome": "Welcome to my academic portfolio. I am a computer science lecturer and researcher at ESI-SBA, exploring the intersection of AI, intelligent systems, networking, and robotics to turn innovative ideas into real-world solutions.",
+  "keywords": [
+    "AI & LLMs",
+    "Edge Computing",
+    "Robotics",
+    "5G/6G",
+    "UAVs",
+    "Digital Twins",
+    "ICN/NDN",
+    "Optimization"
+  ],
+  "location": "Sidi Bel-Abbes, Algeria",
+  "email": "o.serhane@esi-sba.dz",
+  "phone": "+213 657 62 46 68",
+  "profileImage": "/images/profile/dummy-avatar.png",
+  "navigation": [
+    {
+      "label": "Teaching",
+      "path": "/teaching"
+    },
+    {
+      "label": "Publications",
+      "path": "/publications"
+    },
+    {
+      "label": "Student Projects",
+      "path": "/student-projects"
+    },
+    {
+      "label": "Projects",
+      "path": "/projects"
+    },
+    {
+      "label": "Blog",
+      "path": "/blog"
+    }
+  ],
+  "secondaryNavigation": [
+    {
+      "label": "About",
+      "path": "/about"
+    },
+    {
+      "label": "Research",
+      "path": "/research"
+    },
+    {
+      "label": "Fablab",
+      "path": "/fablab"
+    },
+    {
+      "label": "CDE / Entrepreneurship",
+      "path": "/entrepreneurship"
+    },
+    {
+      "label": "CV",
+      "path": "/cv"
+    },
+    {
+      "label": "Contact",
+      "path": "/contact"
+    }
+  ],
+  "homeActions": [
+    {
+      "label": "My Background",
+      "path": "/about"
+    },
+    {
+      "label": "Research Highlights",
+      "path": "/research"
+    },
+    {
+      "label": "Blog",
+      "path": "/blog"
+    }
+  ],
+  "homeTiles": [
+    {
+      "label": "Teaching",
+      "subtitle": "Course introductions and downloadable lecture PDFs",
+      "path": "/teaching",
+      "image": "/images/home/teaching.svg"
+    },
+    {
+      "label": "Publications",
+      "subtitle": "Peer-reviewed journal and conference publications",
+      "path": "/publications",
+      "image": "/images/home/publications.svg"
+    },
+    {
+      "label": "Student Projects",
+      "subtitle": "Supervised student work with images and optional video demos",
+      "path": "/student-projects",
+      "image": "/images/home/student-projects.svg"
+    },
+    {
+      "label": "Projects",
+      "subtitle": "Research prototypes, software systems, robotics, and applied innovation",
+      "path": "/projects",
+      "image": "/images/home/projects.svg"
+    },
+    {
+      "label": "Blog",
+      "subtitle": "Scientific notes, explainers, experiments, and technical writing",
+      "path": "/blog",
+      "image": "/images/home/blog.svg"
+    }
+  ],
+  "homeSections": [
+    "teaching",
+    "publications",
+    "student-projects",
+    "projects",
+    "blog"
+  ],
+  "metrics": [
+    {
+      "value": "6",
+      "label": "Selected publications"
+    },
+    {
+      "value": "2022",
+      "label": "Ph.D. in Computer Science"
+    },
+    {
+      "value": "1st",
+      "label": "DroneLoad 2025 — Junior Category"
+    }
+  ]
+}

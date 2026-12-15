@@ -1,0 +1,17 @@
+{
+  "title": "ESI-SBA Fablab",
+  "description": "A portfolio area for prototypes, student builds, robotics, UAV work, and hands-on innovation connected to ESI-SBA.",
+  "link": "https://fablab.esi-sba.dz",
+  "items": [
+    {
+      "title": "Robotics & prototyping",
+      "description": "Space reserved for verified Fablab projects, photos, build notes, and demonstrations.",
+      "image": "/images/fablab/placeholder.svg"
+    },
+    {
+      "title": "UAV & student innovation",
+      "description": "Use this section to publish competition builds, flight prototypes, and student-team outcomes.",
+      "image": "/images/projects/droneload-international-2025.svg"
+    }
+  ]
+}

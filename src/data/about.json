@@ -1,0 +1,102 @@
+{
+  "summary": "Lecturer Class B at ESI-SBA in Sidi Bel-Abbes, Algeria, and researcher in the Service Oriented Computing group at LabRI-SBA. He holds a Ph.D. in Computer Science from Mustapha Stambouli University (2022). His current interests span robotics, artificial intelligence and large language models, drones and UAV systems, digital twins, 5G and next-generation wireless networks, IoT, ICN/NDN, mobile edge computing, metaheuristic optimization, and deep reinforcement learning. He also works as a full-stack developer and supervises student innovation projects.",
+  "position": "Lecturer Class B, ESI-SBA — Higher School of Computer Science, Sidi Bel-Abbes, Algeria",
+  "researchGroup": "Service Oriented Computing (SOC), LabRI-SBA",
+  "researchInterests": [
+    "Robotics",
+    "Artificial Intelligence",
+    "Large Language Models",
+    "Drones & UAV Systems",
+    "Digital Twins",
+    "5G / Next-Generation Wireless Networks",
+    "Internet of Things",
+    "Information-Centric Networking",
+    "Named Data Networking",
+    "Complex Networks",
+    "Mobile Edge Computing",
+    "Metaheuristic Optimization",
+    "Deep Reinforcement Learning"
+  ],
+  "education": [
+    {
+      "degree": "Ph.D. in Computer Science",
+      "institution": "Mustapha Stambouli University, Mascara, Algeria",
+      "period": "Sep 2018 – Jun 2022",
+      "detail": "Dissertation: Proactive Mobility, Naming and Caching in Future Beyond 5G Network-Based Mobile Service. Keywords include ICN/NDN, mobility, caching, 5G, complex networks, and predictive/proactive models.",
+      "advisor": "Hassine Moungla; Khadidja Yahiaoui"
+    },
+    {
+      "degree": "M.Sc. in Computer Science (Distinction)",
+      "institution": "Djillali Liabes University, Sidi Bel-Abbes, Algeria",
+      "period": "Sep 2014 – Jun 2016",
+      "detail": "Field: Information Systems and Telecommunication — Distributed Information Systems. Thesis focused on a management system for teaching tasks at ESI-SBA.",
+      "advisor": "Pr. Bensaber Djamel"
+    },
+    {
+      "degree": "B.Sc. in Computer Science",
+      "institution": "Djillali Liabes University, Sidi Bel-Abbes, Algeria",
+      "period": "Sep 2011 – Jun 2014",
+      "detail": "Field: Computer Networking. Bachelor thesis: Design and Conception of a Distributed System — Purchasing Application.",
+      "advisor": "Pr. Keskes Nabil"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Full-Stack Developer",
+      "period": "Present",
+      "details": [
+        "Back-end and front-end development",
+        "Java, Python, C, JavaScript, PHP, Node.js, React",
+        "Principal developer of the ESI-SBA virtual tour website",
+        "AI, deep learning, deep reinforcement learning, queuing theory, and optimization"
+      ]
+    },
+    {
+      "title": "Software & Mobile Projects",
+      "period": "Selected work",
+      "details": [
+        "iCoffee-boss mobile application for café management",
+        "Esi-Learnify mobile application for student comprehension evaluation",
+        "Commercial desktop applications including iCoffee, Hunter, and EasyShop",
+        "Data-center hardware/software installation and server management experience"
+      ]
+    }
+  ],
+  "skills": [
+    "Java",
+    "Python",
+    "C",
+    "JavaScript",
+    "PHP",
+    "Node.js",
+    "React",
+    "Full-Stack Development",
+    "Artificial Intelligence",
+    "Deep Learning",
+    "Deep Reinforcement Learning",
+    "Queuing Theory",
+    "Optimization",
+    "IoT",
+    "Cloud / Edge Computing",
+    "Data-Center Management"
+  ],
+  "languages": [
+    {
+      "name": "Arabic",
+      "level": "Mother Tongue"
+    },
+    {
+      "name": "English",
+      "level": "Advanced Level (TOEFL)"
+    },
+    {
+      "name": "French",
+      "level": "B2 Level (TCF)"
+    }
+  ],
+  "hobbies": [
+    "Football",
+    "Travelling",
+    "Swimming"
+  ]
+}

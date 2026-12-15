@@ -1,0 +1,24 @@
+{
+  "role": "Head of CDE",
+  "intro": "Portfolio section for entrepreneurship, startup support, training, events, mentorship, and projects connected to the CDE ecosystem.",
+  "sections": [
+    {
+      "title": "Programs & Activities",
+      "items": [
+        "Add current CDE programs, calls, and structured entrepreneurship activities here."
+      ]
+    },
+    {
+      "title": "Startups / Projects",
+      "items": [
+        "Add verified startup teams, projects, milestones, and outcomes here."
+      ]
+    },
+    {
+      "title": "Events, Training & Mentorship",
+      "items": [
+        "Add verified workshops, mentoring activities, and entrepreneurship events here."
+      ]
+    }
+  ]
+}
