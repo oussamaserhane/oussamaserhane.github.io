@@ -7,7 +7,7 @@ category: IoT / Smart Transport
 tags: RFID, IoT, Smart Cities, Mobile Application, Urban Mobility
 featured: true
 cover: ./1776426409854.jpg
-youtube: TO_BE_ADDED
+
 projectLink: https://lnkd.in/p/dJR3UBZr
 students: Mohammed Salih Bendella, Houssem Bentaallah, Abdelhadi Rezgui, Nor El Imane Mazari, Nada Hamlaoui, Yousra Derrar
 award: 3rd Place — Smart Solutions for Sustainable Cities national competition
@@ -37,5 +37,3 @@ CIGO Card secured **3rd Place** in the national **Smart Solutions for Sustainabl
 - Real-time balance visibility
 - Complete usage-history tracking
 - Smart-city-oriented public transport management
-
-## Portfolio note

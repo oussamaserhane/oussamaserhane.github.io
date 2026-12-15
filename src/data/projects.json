@@ -3,7 +3,7 @@
     "title": "ESI-SBA Virtual Tour",
     "category": "Web / Immersive Experience",
     "description": "Principal developer of the ESI-SBA virtual tour website, providing an online 360° exploration experience for the school.",
-    "image": "/images/projects/esi-sba-virtual-tour.svg",
+    "image": "",
     "video": "",
     "link": "https://tour.esi-sba.dz",
     "tags": [
@@ -18,7 +18,7 @@
     "title": "Esi-Learnify",
     "category": "Education / Mobile",
     "description": "Interactive classroom framework with a mobile application for students and a dashboard for instructors to evaluate comprehension and engagement during lectures.",
-    "image": "/images/projects/esi-learnify.svg",
+    "image": "",
     "video": "",
     "link": "https://play.google.com/store/apps/details?id=com.learnify",
     "tags": [
@@ -33,7 +33,7 @@
     "title": "iCoffee-boss",
     "category": "Business / Mobile",
     "description": "Mobile application for café management and operational monitoring, including business-focused management features.",
-    "image": "/images/projects/icoffee-boss.svg",
+    "image": "",
     "video": "",
     "link": "https://play.google.com/store/apps/details?id=com.devin.dz",
     "tags": [
@@ -47,7 +47,7 @@
     "title": "GCN-assisted MEC Task Offloading",
     "category": "AI / Edge Research",
     "description": "Research line behind GCN-ATO: graph-learning-assisted task offloading for multi-access edge computing in heterogeneous networks.",
-    "image": "/images/projects/gcn-ato.svg",
+    "image": "",
     "video": "",
     "link": "https://doi.org/10.1109/ICC52391.2025.11161939",
     "tags": [
@@ -59,53 +59,12 @@
     "featured": true
   },
   {
-    "title": "Digital Twin + ICN/NDN",
-    "category": "Digital Twin / Networking",
-    "description": "Active research/project direction connecting digital twins with ICN/NDN and edge-networked environments. Detailed project material will be added when available.",
-    "image": "/images/projects/digital-twin-plus-icn-ndn.svg",
-    "video": "",
-    "link": "TO_BE_ADDED",
-    "tags": [
-      "Digital Twin",
-      "ICN",
-      "NDN",
-      "Edge"
-    ],
-    "featured": false
-  },
-  {
-    "title": "SAHM Delivery Robot",
-    "category": "Robotics",
-    "description": "Robotics project listed for the portfolio. Technical description, media, and demonstration links are pending project documentation.",
-    "image": "/images/projects/sahm-delivery-robot.svg",
-    "video": "",
-    "link": "TO_BE_ADDED",
-    "tags": [
-      "Robotics",
-      "Autonomy"
-    ],
-    "featured": false
-  },
-  {
-    "title": "QUADBOT",
-    "category": "Robotics",
-    "description": "Robotics project listed for the portfolio. Technical description, media, and demonstration links are pending project documentation.",
-    "image": "/images/projects/quadbot.svg",
-    "video": "",
-    "link": "TO_BE_ADDED",
-    "tags": [
-      "Robotics",
-      "Prototype"
-    ],
-    "featured": false
-  },
-  {
     "title": "Commercial Desktop Applications",
     "category": "Software Engineering",
     "description": "Designed and developed commercial desktop applications including iCoffee, Hunter, and EasyShop.",
-    "image": "/images/projects/desktop-apps.svg",
+    "image": "",
     "video": "",
-    "link": "TO_BE_ADDED",
+    "link": "",
     "tags": [
       "Desktop",
       "Software Engineering",

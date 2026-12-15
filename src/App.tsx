@@ -18,7 +18,6 @@ const TeachingModulePage=lazy(()=>import('./pages/TeachingModulePage'));
 const FablabPage=lazy(()=>import('./pages/FablabPage'));
 const EntrepreneurshipPage=lazy(()=>import('./pages/EntrepreneurshipPage'));
 const TeachingPage=lazy(()=>import('./pages/TeachingPage'));
-const ActivitiesPage=lazy(()=>import('./pages/ActivitiesPage'));
 const CVPage=lazy(()=>import('./pages/CVPage'));
 const ContactPage=lazy(()=>import('./pages/ContactPage'));
 const BlogPage=lazy(()=>import('./pages/BlogPage'));

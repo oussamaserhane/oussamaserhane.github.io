@@ -27,9 +27,9 @@ function parsePublications(text:string):Publication[]{
       authors:splitAuthors(field(block,'Authors')),
       venue:field(block,'Venue'),
       year,
-      doi:field(block,'DOI')||'TO_BE_ADDED',
-      pdf:field(block,'PDF')||'TO_BE_ADDED',
-      googleScholar:field(block,'Scholar')||'TO_BE_ADDED',
+      doi:field(block,'DOI')||'',
+      pdf:field(block,'PDF')||'',
+      googleScholar:field(block,'Scholar')||'',
       tags:splitTags(field(block,'Tags')),
     });
   }

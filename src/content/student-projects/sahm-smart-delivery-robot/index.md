@@ -36,7 +36,3 @@ SAHM won **1st Place** in the national competition on **Smart Solutions for Sust
 - Dedicated ordering application
 - Flexible delivery scenarios
 - Human-assisted operation for safety and precision
-
-## Portfolio note
-
-

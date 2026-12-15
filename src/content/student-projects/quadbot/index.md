@@ -6,9 +6,7 @@ status: published
 category: Robotics / Embedded Systems
 tags: Robotics, ESP32, MQTT, React, Three.js, IoT, Embedded Systems
 featured: true
-cover: ./cover.svg
-youtube: TO_BE_ADDED
-projectLink: TO_BE_ADDED
+
 students: Khouloud Boutobba, Salsabil Boutouil, Ahmed Bouchiba, Ghanem Seif Arselan, Abdelbasset Yahiaoui
 source: https://fablab.esi-sba.dz/#projects
 source2: https://dz.linkedin.com/in/taha-zegrar-62904333b
@@ -33,7 +31,3 @@ The team consisted of **Khouloud Boutobba**, **Salsabil Boutouil**, **Ahmed Bouc
 - Three.js 3D gait visualizer
 - Power subsystem designed for high peak-current demand
 - Connection-recovery behavior for improved operational robustness
-
-## Portfolio note
-
-The public source confirms the project and technical stack, but no verified YouTube URL was available through the accessible source. The `youtube:` field is therefore intentionally left as `TO_BE_ADDED`.

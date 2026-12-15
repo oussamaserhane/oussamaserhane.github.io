@@ -9,7 +9,7 @@
         "approach": "Use a Graph Convolutional Network to predict relevant KPIs from network conditions and user positions, then use those predictions to guide task-offloading decisions.",
         "results": "The reported evaluation uses real-world mobility and network traces and shows reductions in energy consumption while preserving task deadlines and system performance.",
         "publication": "GCN-ATO — IEEE ICC 2025",
-        "codeDemo": "TO_BE_ADDED"
+        "codeDemo": ""
       }
     ]
   },
@@ -23,7 +23,7 @@
         "approach": "Combine learning-based task offloading with optimization-oriented content placement and distributed caching strategies.",
         "results": "Peer-reviewed work reports improvements in task energy efficiency, content delivery time, cache utilization, and data distribution depending on the specific method.",
         "publication": "GCN-ATO (ICC 2025); PbCP (Computer Communications 2022); EaCP (ICC 2021)",
-        "codeDemo": "TO_BE_ADDED"
+        "codeDemo": ""
       }
     ]
   },
@@ -37,7 +37,7 @@
         "approach": "Model offloading around predicted network KPIs and edge execution options, with GCN-assisted decision support.",
         "results": "The ICC 2025 study reports lower energy consumption while maintaining execution deadlines and system performance.",
         "publication": "GCN-ATO — IEEE ICC 2025",
-        "codeDemo": "TO_BE_ADDED"
+        "codeDemo": ""
       }
     ]
   },
@@ -48,24 +48,10 @@
       {
         "title": "DroneLoad International 2025 team supervision",
         "problem": "Design and validate a student drone solution for an international challenge under competition constraints.",
-        "approach": "Supervision and team guidance at ESI-SBA. Technical implementation details will be added when project documentation is available.",
+        "approach": "Supervision and team guidance at ESI-SBA.",
         "results": "1st place, Junior Category, DroneLoad International 2025 — A Global Challenge, Paris, France.",
         "publication": "Project / competition achievement",
-        "codeDemo": "TO_BE_ADDED"
-      }
-    ]
-  },
-  {
-    "theme": "Digital Twins",
-    "summary": "Digital-twin systems are an active research interest, especially when connected to edge, IoT, ICN/NDN, and cyber-physical environments.",
-    "items": [
-      {
-        "title": "Digital Twin + ICN/NDN",
-        "problem": "TO_BE_ADDED",
-        "approach": "TO_BE_ADDED",
-        "results": "TO_BE_ADDED",
-        "publication": "TO_BE_ADDED",
-        "codeDemo": "TO_BE_ADDED"
+        "codeDemo": ""
       }
     ]
   },
@@ -79,7 +65,7 @@
         "approach": "Formulate cache placement as a profit function and apply a Tabu-search metaheuristic that combines cache value, delivery value, and replacement reward.",
         "results": "The reported evaluation outperforms compared strategies in memory-resource utilization, data-transmission time, content diversity ratio, and cache-replacement operations.",
         "publication": "Computer Communications, 2022",
-        "codeDemo": "TO_BE_ADDED"
+        "codeDemo": ""
       },
       {
         "title": "Energy-aware cache placement (EaCP)",
@@ -87,7 +73,7 @@
         "approach": "Trade off content-transmission energy against content-caching energy when selecting cache locations.",
         "results": "The study reports energy-efficiency improvements while keeping data replication low and cache-hit ratio high.",
         "publication": "IEEE ICC 2021",
-        "codeDemo": "TO_BE_ADDED"
+        "codeDemo": ""
       },
       {
         "title": "Producer mobility in 5G-enabled ICN",
@@ -95,7 +81,7 @@
         "approach": "A label-based mobility technique that uses location-free naming to support producer handover.",
         "results": "The reported simulations show seamless handover behavior and low data loss/miss.",
         "publication": "IWCMC 2020",
-        "codeDemo": "TO_BE_ADDED"
+        "codeDemo": ""
       }
     ]
   },
@@ -109,15 +95,7 @@
         "approach": "Use a Tabu-search local-search strategy to explore candidate placements using a multi-metric profit objective.",
         "results": "PbCP reports competitive performance compared with alternative caching strategies across multiple network-performance metrics.",
         "publication": "PbCP — Computer Communications 2022",
-        "codeDemo": "TO_BE_ADDED"
-      },
-      {
-        "title": "Deep reinforcement learning",
-        "problem": "TO_BE_ADDED",
-        "approach": "Research interest documented in the current CV; project-specific methodology will be added with the corresponding project/publication.",
-        "results": "TO_BE_ADDED",
-        "publication": "TO_BE_ADDED",
-        "codeDemo": "TO_BE_ADDED"
+        "codeDemo": ""
       }
     ]
   }

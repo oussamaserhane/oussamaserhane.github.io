@@ -6,7 +6,7 @@ import { Card } from '../ui/Card';
 
 export function BlogCard({post}:{post:BlogPost}){
   return <Card className="group h-full overflow-hidden p-0">
-    {post.cover?<img src={post.cover} alt="" className="aspect-[16/9] w-full border-b border-slate-200 object-cover transition duration-500 group-hover:scale-[1.02]" loading="lazy"/>:<div className="blog-card-placeholder" aria-hidden="true"/>}
+    {post.cover?<img src={post.cover} alt="" className="aspect-[16/9] w-full border-b border-slate-200 object-cover transition duration-500 group-hover:scale-[1.02]" loading="lazy"/>:null}
     <div className="p-5">
       <div className="flex flex-wrap items-center gap-2"><Badge className="text-orange-700">{post.category}</Badge>{import.meta.env.DEV&&<Badge>{post.status}</Badge>}</div>
       <h3 className="mt-4 font-display text-xl font-bold text-slate-950">{post.title}</h3>

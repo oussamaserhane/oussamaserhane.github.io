@@ -6,8 +6,7 @@ status: published
 category: UAV / Networked Robotics
 tags: Drone Show, UAV, Pixhawk, Raspberry Pi, IP Networking, Autonomous Flight
 featured: false
-cover: ./cover.svg
-youtube: TO_BE_ADDED
+
 projectLink: https://fablab.esi-sba.dz/projects/DroneShow
 source: https://fablab.esi-sba.dz/projects/DroneShow
 source2: https://www.linkedin.com/posts/anis-rabah-2a780925a_dronetechnology-innovation-pixhawk-activity-7278883944496824320-oJej
@@ -28,7 +27,3 @@ source2: https://www.linkedin.com/posts/anis-rabah-2a780925a_dronetechnology-inn
 ## Student team and achievement
 
 The public student post names **Anis Rabah, Ilyes Taha KERZABI, Merzouka Youness, and Hichem Guezzen** as the team behind the prototype. The project was presented at the **Second Edition of the National Event for Paragliding and Aircraft Design**, where the team reported achieving **3rd place**.
-
-## Video
-
-The supplied FabLab page may contain embedded media, but its YouTube identifier was not exposed by the available crawler. The `youtube:` field is therefore left as `TO_BE_ADDED` rather than inserting an unverified link.

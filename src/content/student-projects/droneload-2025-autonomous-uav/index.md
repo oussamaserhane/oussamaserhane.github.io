@@ -6,8 +6,7 @@ status: published
 category: UAV / Autonomous Systems
 tags: UAV, Autonomous Systems, Computer Vision, AI, Payload Delivery, Drone Competition
 featured: true
-cover: ./cover.svg
-youtube: TO_BE_ADDED
+
 projectLink: https://dz.linkedin.com/in/anis-rabah-2a780925a
 students: Anis Rabah, Merzouka Youness, Hichem Guezzen, Ilyes Taha Kerzabi
 supervisors: Oussama Serhane, Sidi-Mohammed Benslimane
@@ -41,7 +40,3 @@ In its first participation at DroneLoad International, the team achieved:
 - Navigation through constrained/narrow passages
 - Onboard object detection and computer vision
 - Real-time decision making in a dynamic environment
-
-## Portfolio note
-
-No verified YouTube URL for the 2025 competition project was exposed by the accessible sources, so `youtube:` remains `TO_BE_ADDED`.

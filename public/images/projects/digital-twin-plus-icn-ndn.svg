@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="DIGITAL TWIN + ICN/NDN">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07121d"/><stop offset="1" stop-color="#0d2534"/></linearGradient><radialGradient id="r"><stop stop-color="#4fd1c5" stop-opacity=".28"/><stop offset="1" stop-color="#4fd1c5" stop-opacity="0"/></radialGradient></defs>
-<rect width="1200" height="675" fill="url(#g)"/><circle cx="930" cy="120" r="260" fill="url(#r)"/><g stroke="#5eead4" stroke-opacity=".18" fill="none"><path d="M0 540C220 420 370 610 590 470S920 350 1200 480"/><path d="M0 580C220 460 390 650 620 500S940 390 1200 520"/><circle cx="930" cy="150" r="96"/><circle cx="930" cy="150" r="160"/></g>
-<g fill="#99f6e4"><circle cx="930" cy="54" r="6"/><circle cx="1090" cy="150" r="5"/><circle cx="844" cy="235" r="4"/></g>
-<text x="70" y="92" fill="#5eead4" font-family="Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="5">PROJECT / 06</text>
-<text x="70" y="450" fill="#f8fafc" font-family="Arial, sans-serif" font-size="54" font-weight="700">DIGITAL TWIN + ICN/NDN</text>
-<text x="70" y="505" fill="#94a3b8" font-family="Arial, sans-serif" font-size="24">Research Direction</text>
-<rect x="70" y="555" width="120" height="4" rx="2" fill="#5eead4"/>
-</svg>

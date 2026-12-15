@@ -43,3 +43,6 @@ coverage/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Private local portfolio content editor and backups
+/.portfolio-local/

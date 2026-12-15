@@ -27,9 +27,9 @@ export function Hero(){
 
       <motion.div initial={{opacity:0,scale:.98}} animate={{opacity:1,scale:1}} transition={{duration:.5,delay:.08}} className="mx-auto w-full max-w-[310px] lg:mx-0 lg:justify-self-end">
         <div className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 shadow-[0_20px_50px_-35px_rgba(15,23,42,.35)]">
-          <img src={s.profileImage} alt="Placeholder avatar for Oussama Serhane" className="aspect-[4/5] w-full object-cover"/>
+          {s.profileImage&&<img src={s.profileImage} alt={s.shortName} className="aspect-[4/5] w-full object-cover"/>}
         </div>
-        <p className="mt-3 text-center text-xs leading-5 text-slate-500">Placeholder avatar — replace with the final portrait later.</p>
+        
       </motion.div>
     </div>
   </section>;

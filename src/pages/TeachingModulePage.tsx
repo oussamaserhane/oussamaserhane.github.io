@@ -19,7 +19,7 @@ export default function TeachingModulePage(){
       <div className="mt-10 border-t border-slate-200 pt-7">
         <h2 className="font-display text-2xl font-bold text-slate-950">Lecture downloads</h2>
         <div className="mt-4 grid gap-3 sm:grid-cols-2">
-          {module.resources.length?module.resources.map(resource=><a key={resource.sourcePath} href={resource.url} download className="focus-ring flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 text-sm font-semibold text-slate-700 hover:border-orange-300 hover:text-orange-700"><span className="inline-flex min-w-0 items-center gap-2"><FileText size={16}/><span className="truncate">{resource.name}</span></span><Download size={15}/></a>):<p className="text-sm text-slate-500">No PDFs have been added to this module folder yet.</p>}
+          {module.resources.length?module.resources.map(resource=><a key={resource.sourcePath} href={resource.url} download className="focus-ring flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 text-sm font-semibold text-slate-700 hover:border-orange-300 hover:text-orange-700"><span className="inline-flex min-w-0 items-center gap-2"><FileText size={16}/><span className="truncate">{resource.name}</span></span><Download size={15}/></a>):<p className="text-sm text-slate-500">No lecture downloads available.</p>}
         </div>
       </div>
     </SectionWrapper>

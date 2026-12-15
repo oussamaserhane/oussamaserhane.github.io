@@ -4,7 +4,7 @@ shortTitle: AI
 code: AI
 order: 2
 level: Computer Science
-semester: TO_BE_ADDED
+
 excerpt: Foundations of artificial intelligence, intelligent problem solving, search, knowledge representation, reasoning, and introductory machine learning concepts.
 ---
 
@@ -21,5 +21,3 @@ This module introduces the foundations of **Artificial Intelligence** and the ma
 - Constraint satisfaction
 - Introductory machine learning concepts
 - Applied AI problem solving
-
-> Replace the sample PDF in this folder with the current lecture material. The website detects PDF files in this folder automatically and creates download links.
