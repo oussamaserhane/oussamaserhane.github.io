@@ -1,6 +1,6 @@
 # Oussama Serhane, Ph.D. — Academic Portfolio
 
-Personal academic website covering research, teaching, publications, supervised student projects, software and engineering projects, and scientific writing.
+Personal academic website covering research, teaching, publications, supervised student projects, software and engineering projects, technical talks, FabLab leadership, and scientific writing.
 
 **Website:** [oussamaserhane.github.io](https://oussamaserhane.github.io/)
 
@@ -28,6 +28,7 @@ npm run preview
 | Teaching and lecture resources | `src/content/teaching/` |
 | Publications | `src/content/publications/publications.md` |
 | Student projects | `src/content/student-projects/` |
+| Talks and event photos | `src/content/talks/` |
 | Scientific blog | `src/content/blogs/` |
 | CV and public media | `public/` |
 

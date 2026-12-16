@@ -1,18 +1,18 @@
 {
   "name": "Oussama Serhane, Ph.D.",
   "shortName": "Oussama Serhane",
-  "tagline": "Computer Science Academic · Researcher · Innovation & Entrepreneurship",
-  "intro": "My work spans artificial intelligence, edge computing, next-generation networks, robotics, UAV systems, digital twins, IoT/ICN, and optimization.",
-  "welcome": "Welcome to my academic portfolio. I am a computer science lecturer and researcher at ESI-SBA, exploring the intersection of AI, intelligent systems, networking, and robotics to turn innovative ideas into real-world solutions.",
+  "tagline": "AI Researcher · University Lecturer · FabLab Head",
+  "intro": "My research focuses on artificial intelligence, deep reinforcement learning, optimization, humanoid robotics and intelligent networked systems.",
+  "welcome": "I am a university lecturer, AI researcher and Head of FabLab at ESI-SBA. My work connects artificial intelligence, robotics, optimization and intelligent networked systems with hands-on engineering, student mentorship and applied research.",
   "keywords": [
+    "Humanoid Robotics",
     "AI & LLMs",
-    "Edge Computing",
-    "Robotics",
-    "5G/6G",
+    "Deep Reinforcement Learning",
+    "Optimization",
     "UAVs",
     "Digital Twins",
-    "ICN/NDN",
-    "Optimization"
+    "Edge Computing",
+    "5G / ICN / NDN"
   ],
   "location": "Sidi Bel-Abbes, Algeria",
   "email": "o.serhane@esi-sba.dz",
@@ -34,6 +34,10 @@
     {
       "label": "Projects",
       "path": "/projects"
+    },
+    {
+      "label": "Talks",
+      "path": "/talks"
     },
     {
       "label": "Blog",
@@ -102,6 +106,12 @@
       "image": "/images/home/projects.svg"
     },
     {
+      "label": "Talks",
+      "subtitle": "Talks, technical presentations and training sessions",
+      "path": "/talks",
+      "image": "/images/home/talks.svg"
+    },
+    {
       "label": "Blog",
       "subtitle": "Scientific notes, explainers, experiments, and technical writing",
       "path": "/blog",
@@ -113,11 +123,12 @@
     "publications",
     "student-projects",
     "projects",
+    "talks",
     "blog"
   ],
   "metrics": [
     {
-      "value": "6",
+      "value": "7",
       "label": "Selected publications"
     },
     {

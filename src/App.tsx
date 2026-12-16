@@ -20,6 +20,8 @@ const EntrepreneurshipPage=lazy(()=>import('./pages/EntrepreneurshipPage'));
 const TeachingPage=lazy(()=>import('./pages/TeachingPage'));
 const CVPage=lazy(()=>import('./pages/CVPage'));
 const ContactPage=lazy(()=>import('./pages/ContactPage'));
+const TalksPage=lazy(()=>import('./pages/TalksPage'));
+const TalkPage=lazy(()=>import('./pages/TalkPage'));
 const BlogPage=lazy(()=>import('./pages/BlogPage'));
 const BlogPostPage=lazy(()=>import('./pages/BlogPostPage'));
 const NotFoundPage=lazy(()=>import('./pages/NotFoundPage'));
@@ -41,7 +43,7 @@ export default function App(){
     <Navbar/>
     <main><AnimatePresence mode="wait"><motion.div key={location.pathname} initial={{opacity:0,y:4}} animate={{opacity:1,y:0}} exit={{opacity:0}} transition={{duration:.22}}><Suspense fallback={<div className="mx-auto max-w-7xl px-5 py-20 text-slate-500">Loading…</div>}><Routes location={location}>
       <Route path="/" element={<HomePage/>}/><Route path="/about" element={<AboutPage/>}/><Route path="/research" element={<ResearchPage/>}/><Route path="/publications" element={<PublicationsPage/>}/><Route path="/projects" element={<ProjectsPage/>}/><Route path="/student-projects" element={<StudentProjectsPage/>}/><Route path="/student-projects/:slug" element={<StudentProjectPage/>}/><Route path="/fablab" element={<FablabPage/>}/><Route path="/entrepreneurship" element={<EntrepreneurshipPage/>}/><Route path="/teaching" element={<TeachingPage/>}/><Route path="/teaching/:slug" element={<TeachingModulePage/>}/>
-      <Route path="/cv" element={<CVPage/>}/><Route path="/contact" element={<ContactPage/>}/><Route path="/blog" element={<BlogPage/>}/><Route path="/blog/:slug" element={<BlogPostPage/>}/><Route path="*" element={<NotFoundPage/>}/>
+      <Route path="/cv" element={<CVPage/>}/><Route path="/contact" element={<ContactPage/>}/><Route path="/talks" element={<TalksPage/>}/><Route path="/talks/:slug" element={<TalkPage/>}/><Route path="/blog" element={<BlogPage/>}/><Route path="/blog/:slug" element={<BlogPostPage/>}/><Route path="*" element={<NotFoundPage/>}/>
     </Routes></Suspense></motion.div></AnimatePresence></main>
     <Footer/>
   </>;

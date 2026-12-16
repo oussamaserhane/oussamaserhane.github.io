@@ -1,21 +1,24 @@
 {
-  "summary": "Lecturer Class B at ESI-SBA in Sidi Bel-Abbes, Algeria, and researcher in the Service Oriented Computing group at LabRI-SBA. He holds a Ph.D. in Computer Science from Mustapha Stambouli University (2022). His current interests span robotics, artificial intelligence and large language models, drones and UAV systems, digital twins, 5G and next-generation wireless networks, IoT, ICN/NDN, mobile edge computing, metaheuristic optimization, and deep reinforcement learning. He also works as a full-stack developer and supervises student innovation projects.",
-  "position": "Lecturer Class B, ESI-SBA — Higher School of Computer Science, Sidi Bel-Abbes, Algeria",
+  "summary": "I am a computer science Ph.D., university lecturer and researcher at ESI-SBA, working in artificial intelligence, deep reinforcement learning, optimization and intelligent networked systems. As Head of FabLab for over one year, I help students turn ideas into physical prototypes using industrial fabrication equipment. My teaching and mentorship cover AI, robotics, drone competitions, CAD and software development. I supervised the team that won first place in the junior category at DroneLoad International 2025 in Paris. My current research interests include humanoid robotics and AI-enabled robotic systems.",
+  "position": "University Lecturer (Class B), Researcher and Head of FabLab — ESI-SBA, Algeria",
   "researchGroup": "Service Oriented Computing (SOC), LabRI-SBA",
   "researchInterests": [
+    "Humanoid robotics",
+    "Artificial intelligence",
     "Robotics",
-    "Artificial Intelligence",
-    "Large Language Models",
-    "Drones & UAV Systems",
-    "Digital Twins",
-    "5G / Next-Generation Wireless Networks",
+    "Deep reinforcement learning",
+    "Optimization",
+    "Drones & UAV systems",
+    "Large language models",
+    "Digital twins",
+    "5G and next-generation wireless networks",
     "Internet of Things",
     "Information-Centric Networking",
     "Named Data Networking",
-    "Complex Networks",
+    "Complex networks",
     "Mobile Edge Computing",
-    "Metaheuristic Optimization",
-    "Deep Reinforcement Learning"
+    "5G / Next-Generation Wireless Networks",
+    "Metaheuristic Optimization"
   ],
   "education": [
     {
@@ -41,6 +44,24 @@
     }
   ],
   "experience": [
+    {
+      "title": "University Lecturer (Class B) and Researcher",
+      "period": "Present",
+      "details": [
+        "Deliver lectures in Artificial Intelligence, Object-Oriented Programming, and Algorithms and Data Structures, including Java programming.",
+        "Conduct research in the Service Oriented Computing group at LabRI-SBA.",
+        "Supervise and mentor students in robotics and drone competitions."
+      ]
+    },
+    {
+      "title": "Head of FabLab (Fabrication Laboratory)",
+      "period": "Present · 1+ year",
+      "details": [
+        "Lead the ESI-SBA FabLab and support students in design, fabrication and prototyping using industrial machines and digital fabrication equipment.",
+        "Provide hands-on guidance in CAD and 3D modeling using Autodesk Fusion (Fusion 360).",
+        "Deliver technical training sessions and talks on 3D modeling and drone technologies."
+      ]
+    },
     {
       "title": "Full-Stack Developer",
       "period": "Present",
@@ -78,7 +99,15 @@
     "Optimization",
     "IoT",
     "Cloud / Edge Computing",
-    "Data-Center Management"
+    "Data-Center Management",
+    "Robotics",
+    "Drones / UAV Systems",
+    "Autodesk Fusion (Fusion 360)",
+    "CAD",
+    "3D Modeling",
+    "Digital Fabrication",
+    "Prototyping",
+    "Humanoid Robotics (research interest)"
   ],
   "languages": [
     {
@@ -98,5 +127,20 @@
     "Football",
     "Travelling",
     "Swimming"
+  ],
+  "researchFocus": "Humanoid robotics, AI-enabled robotic systems, deep reinforcement learning and optimization, alongside intelligent networked systems.",
+  "training": [
+    {
+      "title": "Robotics Training – ITEC Programme",
+      "period": "Sep 2026",
+      "location": "India",
+      "description": "International professional training in robotics."
+    },
+    {
+      "title": "Soft Skills Training – ICT-A Course, Fujitsu",
+      "period": "Aug – Dec 2024",
+      "location": "Japan",
+      "description": "Four-month programme focused on professional and technical soft skills development."
+    }
   ]
 }

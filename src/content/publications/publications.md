@@ -1,5 +1,11 @@
 # Publications
 
+## When Does Inertial-Altimetric Fusion Help? A Cross-Filter Study of INS+TERCOM with ESKF, UKF, and Factor-Graph Smoothing
+- **Authors:** Oussama Serhane; Anis Rabah Khaldi; Ilyes Taha Kerzabi; Amine Moussi
+- **Venue:** IEEE ISAIA
+- **Year:** 2026
+- **Tags:** INS, TERCOM, Sensor Fusion, ESKF, UKF, Factor-Graph Smoothing
+
 ## GCN-ATO: GCN-Assisted Task Offloading for Multi-Access Edge Computing in Hetnets
 - **Authors:** Oussama Serhane; Hassine Moungla
 - **Venue:** IEEE International Conference on Communications (ICC)

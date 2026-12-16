@@ -43,6 +43,7 @@ export interface AboutData {
   skills: string[];
   languages: {name:string;level:string}[];
   hobbies: string[];
+  training?: { title:string; period:string; location:string; description:string }[];
 }
 export interface ResearchItem { title:string; problem:string; approach:string; results:string; publication:string; codeDemo:string }
 export interface ResearchTheme { theme:string; summary:string; items:ResearchItem[] }
