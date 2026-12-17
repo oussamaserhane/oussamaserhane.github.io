@@ -1,0 +1,87 @@
+/* Scoped homepage-only layout; other routes keep their existing spacing. */
+.home-shell.home-compact{min-height:0;overflow:visible;display:flex;align-items:stretch;}
+.home-compact .home-watermark{clip-path:inset(0);}
+.home-compact .home-watermark-a{left:0;transform:translateX(-48%);}
+.home-compact .home-watermark-b{right:0;transform:translateX(48%);}
+/* Contain decorative overflow without clipping content or suppressing vertical scrolling. */
+.home-shell.home-compact{overflow-x:clip;}
+.home-compact-layout{position:relative;z-index:1;width:100%;max-width:1580px;margin:0 auto;padding:clamp(10px,1.5vh,18px) clamp(18px,3vw,48px);display:grid;grid-template-columns:minmax(290px,365px) minmax(0,1fr);gap:clamp(18px,2.5vw,42px);align-items:stretch;}
+.home-compact-main{min-width:0;display:flex;flex-direction:column;justify-content:center;}
+.home-compact .home-intro{padding:0 0 12px;}
+.home-compact .home-kicker{font-size:10px;letter-spacing:.15em;}
+.home-compact .home-name{margin:8px auto 0;font-size:clamp(2.15rem,3.5vw,3.4rem);line-height:1.08;}
+.home-compact .home-welcome{max-width:850px;margin:12px auto 0;font-size:clamp(.89rem,1.16vw,1.03rem);line-height:1.55;}
+.home-compact .home-affiliation{margin-top:9px;font-size:12px;gap:6px;}
+.home-compact .home-actions{margin-top:14px;gap:9px;}
+.home-compact .home-action-button{min-height:36px;padding:0 13px;font-size:13px;box-shadow:0 5px 12px rgba(185,71,13,.12);}
+.home-compact .home-tile-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 12px;}
+.home-compact .home-tile{min-height:0;height:100%;padding:7px 6px 9px;border-radius:12px;}
+.home-compact .home-tile-visual{height:clamp(74px,10.5vh,112px);max-width:155px;}
+.home-compact .home-tile h2{font-size:clamp(1.05rem,1.45vw,1.32rem);margin:4px 0 0;line-height:1.2;}
+.home-compact .home-tile p{font-size:12px;line-height:1.4;margin:5px auto 0;max-width:250px;}
+.home-compact .home-profile-links{margin-top:12px;padding-top:10px;font-size:11px;gap:6px 13px;}
+/* Compact image-first cards: photos occupy ~40% of each card. */
+.home-recent{min-width:0;min-height:0;align-self:stretch;display:flex;flex-direction:column;overflow:hidden;padding:12px;background:rgba(255,253,249,.92);border:1px solid #eee3d5;border-radius:14px;box-shadow:0 10px 28px -24px rgba(55,42,28,.28);}
+.home-recent-head{flex-shrink:0;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:3px 2px 12px;}
+.home-recent-head h2{font-family:Georgia,Cambria,"Times New Roman",serif;font-size:clamp(1.14rem,1.5vw,1.42rem);line-height:1.15;letter-spacing:-.02em;color:#171717;margin:0;font-weight:700;border-left:4px solid #e95420;padding-left:9px;}
+.home-recent-scroll{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain;scrollbar-width:thin;scrollbar-color:#cbb9a6 transparent;scrollbar-gutter:stable;padding:3px 5px 4px 3px;}
+.home-recent-scroll::-webkit-scrollbar{width:6px;}
+.home-recent-scroll::-webkit-scrollbar-thumb{background:#cbb9a6;border-radius:8px;}
+.home-recent-scroll:focus-visible{outline:2px solid #ea580c;outline-offset:-2px;border-radius:8px;}
+.home-recent-list{list-style:none;margin:0;padding:0;display:grid;gap:7px;}
+.home-recent-list li{min-width:0;}
+.home-recent-item{display:grid;grid-template-columns:40% minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:9px;align-items:center;min-width:0;height:clamp(78px,11vh,112px);padding:4px;border:1px solid #eee9e1;border-radius:10px;background:#fffdfa;box-shadow:0 2px 5px rgba(55,42,28,.05);text-decoration:none;color:#25211e;transition:border-color .18s,background .18s;}
+.home-recent-item:hover,.home-recent-item:focus-visible{background:#fff7ed;border-color:#f3c4a8;}
+.home-recent-image{width:100%;height:100%;min-height:0;object-fit:cover;border-radius:6px;display:block;background:#f6f0e8;}
+.home-recent-copy{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:4px;min-width:0;padding:1px 4px 1px 0;}
+.home-recent-kind{display:inline-flex;max-width:100%;font-size:10px;line-height:1.2;font-weight:700;color:#9a3412;background:#ffedd5;border-radius:99px;padding:3px 7px;white-space:nowrap;}
+.home-recent-title{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;max-width:100%;font-size:12px;font-weight:700;line-height:1.26;overflow-wrap:anywhere;}
+.home-recent-date{display:flex;align-items:center;gap:4px;color:#746e67;font-size:10.5px;line-height:1.2;white-space:nowrap;}
+.home-recent-item:hover .home-recent-title{color:#b9470d;}
+.home-recent-empty{color:#77716a;font-size:12px;padding:14px 0;}
+@media(min-width:1000px){
+  /* The original home minimum height excluded the footer. Use the whole root as a flex column. */
+  #root:has(.home-compact){min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;}
+  #root:has(.home-compact)>main{flex:1;display:flex;flex-direction:column;}
+  #root:has(.home-compact)>main>div{flex:1;display:flex;flex-direction:column;}
+  #root:has(.home-compact) .home-shell.home-compact{flex:1;}
+  .home-compact-layout{flex:1;align-self:stretch;}
+  /* The right column and viewport set the row height; the feed must not expand it. */
+  .home-recent{contain:size;align-self:stretch;}
+  #root:has(.home-compact) .simple-footer>div{padding-top:11px;padding-bottom:11px;font-size:11px;}
+}
+@media(min-width:1000px) and (max-height:820px){
+  .home-compact-layout{padding-top:10px;padding-bottom:10px;}
+  .home-compact .home-name{font-size:clamp(2rem,3.3vw,2.75rem);}
+  .home-compact .home-welcome{margin-top:9px;line-height:1.45;}
+  .home-compact .home-intro{padding-bottom:7px;}
+  .home-compact .home-tile-visual{height:clamp(65px,10vh,83px);}
+  .home-compact .home-tile{padding-top:5px;padding-bottom:7px;}
+  .home-compact .home-tile-grid{row-gap:5px;}
+  .home-recent{padding:10px;}
+  .home-recent-head{padding-bottom:9px;}
+  .home-recent-list{gap:6px;}
+  .home-recent-item{height:clamp(72px,10.7vh,90px);}
+  .home-recent-copy{gap:3px;}
+}
+@media(max-width:999px){
+  .home-compact-layout{display:flex;flex-direction:column;align-items:stretch;padding:24px 22px;gap:24px;max-width:800px;}
+  .home-compact-main{order:0;}
+  .home-recent{order:1;align-self:stretch;max-height:min(65dvh,620px);}
+  .home-recent-scroll{flex:1 1 auto;min-height:0;}
+  .home-recent-item{grid-template-columns:116px minmax(0,1fr);height:94px;}
+  .home-recent-title{font-size:13px;}
+  .home-compact .home-tile-visual{height:95px;}
+}
+@media(max-width:600px){
+  .home-compact-layout{padding:20px 14px;}
+  .home-compact .home-name{font-size:2.1rem;}
+  .home-compact .home-welcome{font-size:.92rem;}
+  .home-compact .home-tile-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;}
+  .home-compact .home-tile-visual{height:80px;}
+  .home-compact .home-tile h2{font-size:1.1rem;}
+  .home-compact .home-tile p{font-size:11px;}
+}
+
+@media(min-width:1000px) and (max-height:680px){.home-compact-layout{padding-top:10px;padding-bottom:10px}.home-compact .home-tile-visual{height:60px}.home-compact .home-welcome{font-size:.85rem}.home-recent-item{height:70px}.home-recent-kind{font-size:9px;padding:2px 6px}.home-recent-title{font-size:11px}.home-recent-date{font-size:10px}}
+@media(max-width:360px){.home-recent-item{grid-template-columns:88px minmax(0,1fr)}}
