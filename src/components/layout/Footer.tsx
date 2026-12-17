@@ -13,6 +13,7 @@ export function Footer(){
         <a href={l.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
         <Link to="/cv">CV</Link>
         <Link to="/contact">Contact</Link>
+        <Link to="/privacy">Privacy</Link>
       </div>
     </div>
   </footer>;

@@ -39,7 +39,13 @@ jobs:
         run: npm run build -- --base "${{ steps.pages.outputs.base_path }}/"
 
       - name: Create SPA fallback
-        run: cp dist/index.html dist/404.html
+        run: cp dist/index.html dist/404.html      - name: Create direct contact and analytics routes
+        run: |
+          mkdir -p dist/info dist/contact dist/privacy
+          cp dist/index.html dist/info/index.html
+          cp dist/index.html dist/contact/index.html
+          cp dist/index.html dist/privacy/index.html
+
 
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3

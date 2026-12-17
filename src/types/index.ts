@@ -10,7 +10,7 @@ export interface SiteData {
   welcome: string;
   keywords: string[];
   location: string;
-  email: string;
+
   phone: string;
   profileImage: string;
   navigation: NavItem[];

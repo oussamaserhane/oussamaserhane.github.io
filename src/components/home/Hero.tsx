@@ -20,7 +20,7 @@ export function Hero(){
         <div className="mt-8 flex flex-wrap gap-3">
           <Link to="/research" className="focus-ring inline-flex items-center gap-2 rounded-md bg-slate-950 px-5 py-3 text-sm font-semibold text-white hover:bg-orange-700">Research <ArrowRight size={16}/></Link>
           <a href="/cv/Oussama_Serhane_CV.pdf" className="focus-ring inline-flex items-center gap-2 rounded-md border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-800 hover:border-slate-400"><Download size={16}/>CV</a>
-          <a href={`mailto:${s.email}`} className="focus-ring inline-flex items-center gap-2 rounded-md px-4 py-3 text-sm font-semibold text-orange-700 hover:bg-blue-50"><Mail size={16}/>Email</a>
+          <Link to="/contact" className="focus-ring inline-flex items-center gap-2 rounded-md px-4 py-3 text-sm font-semibold text-orange-700 hover:bg-blue-50"><Mail size={16}/>Contact</Link>
         </div>
         <div className="mt-7"><SocialLinks/></div>
       </motion.div>
