@@ -4,6 +4,8 @@ date: 2026-12-23
 status: published
 featured: false
 readingMinutes: 2
+cover: ./AiCover.webp
+excerpt: Artificial Intelligence is transforming almost every aspect of our lives, and education is certainly no exception.
 ---
 
 # The Threat of AI in Education: Are We Raising a Generation That Can Use AI but Cannot Think Without It?
