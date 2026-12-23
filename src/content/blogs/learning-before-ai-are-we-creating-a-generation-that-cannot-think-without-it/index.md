@@ -1,7 +1,7 @@
 ---
 title: Learning Before AI: Are We Creating a Generation That Cannot Think Without It?
 date: 2026-12-23
-status: draft
+status: published
 featured: false
 readingMinutes: 2
 ---
