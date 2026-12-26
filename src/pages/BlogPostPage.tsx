@@ -17,6 +17,12 @@ export default function BlogPostPage(){
       <p className="mt-4 text-sm text-slate-500">{post.date||'Draft'} · {post.readingMinutes} min read</p>
       {post.cover&&<img src={post.cover} alt="" className="mt-8 aspect-[16/7] w-full rounded-2xl border border-slate-200 object-cover"/>}
     </div>
-    <SectionWrapper className="max-w-4xl"><BlogPostContent content={post.content} assetDirectory={post.assetDirectory}/></SectionWrapper>
+
+<section className="mx-auto w-full max-w-4xl px-5 py-14 md:px-8 md:py-20">
+  <BlogPostContent
+    content={post.content}
+    assetDirectory={post.assetDirectory}
+  />
+</section>
   </>;
 }
